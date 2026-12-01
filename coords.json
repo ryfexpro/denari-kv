@@ -25,45 +25,53 @@
   "n": 3,
   "label": "Pușkin 35",
   "q": [
+   "Strada Alexandr Pușkin 35, Chișinău",
    "Strada Alexandru Pușkin 35, Chișinău",
-   "Pushkin 35 Chisinau"
+   "Pușkin 35, Chișinău",
+   "Pushkin Street 35, Chisinau"
   ],
-  "lat": null,
-  "lon": null,
-  "found": null
+  "lat": 47.0269887,
+  "lon": 28.8383939,
+  "found": "Gramofon, 35, Strada Alexandr Pușkin, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova"
  },
  {
   "n": 4,
   "label": "Pușkin 37",
   "q": [
+   "Strada Alexandr Pușkin 37, Chișinău",
    "Strada Alexandru Pușkin 37, Chișinău",
-   "Pushkin 37 Chisinau"
+   "Pușkin 37, Chișinău",
+   "Pushkin Street 37, Chisinau"
   ],
-  "lat": null,
-  "lon": null,
-  "found": null
+  "lat": 47.0274821,
+  "lon": 28.8389972,
+  "found": "37, Strada Alexandr Pușkin, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2012, Moldova"
  },
  {
   "n": 5,
   "label": "Pușkin 50",
   "q": [
+   "Strada Alexandr Pușkin 50, Chișinău",
    "Strada Alexandru Pușkin 50, Chișinău",
-   "Pushkin 50 Chisinau"
+   "Pușkin 50, Chișinău",
+   "Pushkin Street 50, Chisinau"
   ],
-  "lat": null,
-  "lon": null,
-  "found": null
+  "lat": 47.0276518,
+  "lon": 28.8400576,
+  "found": "50, Strada Alexandr Pușkin, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova"
  },
  {
   "n": 6,
   "label": "Pușkin 52",
   "q": [
+   "Strada Alexandr Pușkin 52, Chișinău",
    "Strada Alexandru Pușkin 52, Chișinău",
-   "Pushkin 52 Chisinau"
+   "Pușkin 52, Chișinău",
+   "Pushkin Street 52, Chisinau"
   ],
-  "lat": null,
-  "lon": null,
-  "found": null
+  "lat": 47.0282403,
+  "lon": 28.8409418,
+  "found": "52, Strada Alexandr Pușkin, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova"
  },
  {
   "n": 7,
@@ -102,8 +110,9 @@
   "n": 10,
   "label": "Hasdeu 98/1",
   "q": [
-   "Strada Bogdan Petriceicu Hasdeu 98/1, Chișinău",
-   "Strada Bogdan Petriceicu Hasdeu 98, Chișinău"
+   "Strada Bogdan Petriceicu Hașdeu 98/1, Chișinău",
+   "Hașdeu 98/1, Chișinău",
+   "Strada Bogdan Petriceicu Hașdeu 98, Chișinău"
   ],
   "lat": 47.0357249,
   "lon": 28.838295,
