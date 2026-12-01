@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "label": "Alexandru cel Bun 96",
+  "q": [
+   "Strada Alexandru cel Bun 96, Chișinău",
+   "Alexandru cel Bun 96 Chisinau"
+  ],
+  "lat": 47.0274746,
+  "lon": 28.8372996,
+  "found": "96, Strada Alexandru cel Bun, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova"
+ },
+ {
+  "n": 2,
+  "label": "Eugen Doga 4",
+  "q": [
+   "Strada Eugen Doga 4, Chișinău",
+   "Eugen Doga 4 Chisinau"
+  ],
+  "lat": 47.0277806,
+  "lon": 28.8375169,
+  "found": "4, Strada Eugen Doga, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova"
+ },
+ {
+  "n": 3,
+  "label": "Pușkin 35",
+  "q": [
+   "Strada Alexandru Pușkin 35, Chișinău",
+   "Pushkin 35 Chisinau"
+  ],
+  "lat": null,
+  "lon": null,
+  "found": null
+ },
+ {
+  "n": 4,
+  "label": "Pușkin 37",
+  "q": [
+   "Strada Alexandru Pușkin 37, Chișinău",
+   "Pushkin 37 Chisinau"
+  ],
+  "lat": null,
+  "lon": null,
+  "found": null
+ },
+ {
+  "n": 5,
+  "label": "Pușkin 50",
+  "q": [
+   "Strada Alexandru Pușkin 50, Chișinău",
+   "Pushkin 50 Chisinau"
+  ],
+  "lat": null,
+  "lon": null,
+  "found": null
+ },
+ {
+  "n": 6,
+  "label": "Pușkin 52",
+  "q": [
+   "Strada Alexandru Pușkin 52, Chișinău",
+   "Pushkin 52 Chisinau"
+  ],
+  "lat": null,
+  "lon": null,
+  "found": null
+ },
+ {
+  "n": 7,
+  "label": "Dosoftei 100",
+  "q": [
+   "Strada Mitropolit Dosoftei 100, Chișinău",
+   "Dosoftei 100 Chisinau"
+  ],
+  "lat": 47.0277288,
+  "lon": 28.8331951,
+  "found": "100, Strada Mitropolit Dosoftei, Chișinău, sectorul Buiucani, Municipiul Chișinău, MD-2012, Moldova"
+ },
+ {
+  "n": 8,
+  "label": "Ștefan cel Mare 64",
+  "q": [
+   "Bulevardul Ștefan cel Mare și Sfînt 64, Chișinău",
+   "Stefan cel Mare 64 Chisinau"
+  ],
+  "lat": 47.0194392,
+  "lon": 28.8409381,
+  "found": "Express Bani, 64, Bulevardul Ștefan cel Mare și Sfânt, Caucaz, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2001, Moldova"
+ },
+ {
+  "n": 9,
+  "label": "31 August 1989 59",
+  "q": [
+   "Strada 31 August 1989 59, Chișinău",
+   "31 August 1989 59 Chisinau"
+  ],
+  "lat": 47.0161485,
+  "lon": 28.8384244,
+  "found": "59, Strada 31 August 1989, Caucaz, Chișinău, sectorul Centru, Municipiul Chișinău, MD-2001, Moldova"
+ },
+ {
+  "n": 10,
+  "label": "Hasdeu 98/1",
+  "q": [
+   "Strada Bogdan Petriceicu Hasdeu 98/1, Chișinău",
+   "Strada Bogdan Petriceicu Hasdeu 98, Chișinău"
+  ],
+  "lat": 47.0357249,
+  "lon": 28.838295,
+  "found": "Strada Bogdan Petriceicu Hașdeu, Visterniceni, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova"
+ }
+]
