@@ -114,8 +114,12 @@
    "Hașdeu 98/1, Chișinău",
    "Strada Bogdan Petriceicu Hașdeu 98, Chișinău"
   ],
-  "lat": 47.0357249,
-  "lon": 28.838295,
-  "found": "Strada Bogdan Petriceicu Hașdeu, Visterniceni, Chișinău, sectorul Rîșcani, Municipiul Chișinău, MD-2005, Moldova"
+  "fix": [
+   47.0370593,
+   28.8369663
+  ],
+  "lat": 47.0370593,
+  "lon": 28.8369663,
+  "found": "manual (Google Maps)"
  }
 ]
