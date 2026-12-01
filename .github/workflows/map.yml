@@ -2,7 +2,7 @@ name: build-map
 on:
   push:
     branches: [maps]
-    paths: [buildings.json, build.py]
+    paths: [buildings.json, build.py, probe.py]
 permissions:
   contents: write
 jobs:
@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: pip install requests pillow
-      - run: python build.py
+      - run: python build.py && python probe.py
       - run: |
           git config user.name map-bot; git config user.email map-bot@users.noreply.github.com
-          git add map.png coords.json; git commit -m "map output" && git push
+          git add map.png coords.json probe.json; git commit -m "map output" && git push
