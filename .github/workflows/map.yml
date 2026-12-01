@@ -2,7 +2,7 @@ name: build-map
 on:
   push:
     branches: [maps]
-    paths: [buildings.json, build.py, probe.py]
+    paths: [build.py]
 permissions:
   contents: write
 jobs:
@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: pip install requests pillow
-      - run: python build.py
+      - run: sudo apt-get install -y fonts-dejavu-core >/dev/null; python build.py
       - run: |
           git config user.name map-bot; git config user.email map-bot@users.noreply.github.com
-          git add map.png coords.json probe.json; git commit -m "map output" && git push
+          git add overview.png detail.png; git commit -m "map output" && git push
