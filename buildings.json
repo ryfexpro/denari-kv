@@ -1,12 +1,91 @@
 [
- {"n":1,"label":"Alexandru cel Bun 96","q":["Strada Alexandru cel Bun 96, Chișinău","Alexandru cel Bun 96 Chisinau"]},
- {"n":2,"label":"Eugen Doga 4","q":["Strada Eugen Doga 4, Chișinău","Eugen Doga 4 Chisinau"]},
- {"n":3,"label":"Pușkin 35","q":["Strada Alexandru Pușkin 35, Chișinău","Pushkin 35 Chisinau"]},
- {"n":4,"label":"Pușkin 37","q":["Strada Alexandru Pușkin 37, Chișinău","Pushkin 37 Chisinau"]},
- {"n":5,"label":"Pușkin 50","q":["Strada Alexandru Pușkin 50, Chișinău","Pushkin 50 Chisinau"]},
- {"n":6,"label":"Pușkin 52","q":["Strada Alexandru Pușkin 52, Chișinău","Pushkin 52 Chisinau"]},
- {"n":7,"label":"Dosoftei 100","q":["Strada Mitropolit Dosoftei 100, Chișinău","Dosoftei 100 Chisinau"]},
- {"n":8,"label":"Ștefan cel Mare 64","q":["Bulevardul Ștefan cel Mare și Sfînt 64, Chișinău","Stefan cel Mare 64 Chisinau"]},
- {"n":9,"label":"31 August 1989 59","q":["Strada 31 August 1989 59, Chișinău","31 August 1989 59 Chisinau"]},
- {"n":10,"label":"Hasdeu 98/1","q":["Strada Bogdan Petriceicu Hasdeu 98/1, Chișinău","Strada Bogdan Petriceicu Hasdeu 98, Chișinău"]}
+ {
+  "n": 1,
+  "label": "Alexandru cel Bun 96",
+  "q": [
+   "Strada Alexandru cel Bun 96, Chișinău",
+   "Alexandru cel Bun 96 Chisinau"
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Eugen Doga 4",
+  "q": [
+   "Strada Eugen Doga 4, Chișinău",
+   "Eugen Doga 4 Chisinau"
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Pușkin 35",
+  "q": [
+   "Strada Alexandr Pușkin 35, Chișinău",
+   "Strada Alexandru Pușkin 35, Chișinău",
+   "Pușkin 35, Chișinău",
+   "Pushkin Street 35, Chisinau"
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Pușkin 37",
+  "q": [
+   "Strada Alexandr Pușkin 37, Chișinău",
+   "Strada Alexandru Pușkin 37, Chișinău",
+   "Pușkin 37, Chișinău",
+   "Pushkin Street 37, Chisinau"
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Pușkin 50",
+  "q": [
+   "Strada Alexandr Pușkin 50, Chișinău",
+   "Strada Alexandru Pușkin 50, Chișinău",
+   "Pușkin 50, Chișinău",
+   "Pushkin Street 50, Chisinau"
+  ]
+ },
+ {
+  "n": 6,
+  "label": "Pușkin 52",
+  "q": [
+   "Strada Alexandr Pușkin 52, Chișinău",
+   "Strada Alexandru Pușkin 52, Chișinău",
+   "Pușkin 52, Chișinău",
+   "Pushkin Street 52, Chisinau"
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Dosoftei 100",
+  "q": [
+   "Strada Mitropolit Dosoftei 100, Chișinău",
+   "Dosoftei 100 Chisinau"
+  ]
+ },
+ {
+  "n": 8,
+  "label": "Ștefan cel Mare 64",
+  "q": [
+   "Bulevardul Ștefan cel Mare și Sfînt 64, Chișinău",
+   "Stefan cel Mare 64 Chisinau"
+  ]
+ },
+ {
+  "n": 9,
+  "label": "31 August 1989 59",
+  "q": [
+   "Strada 31 August 1989 59, Chișinău",
+   "31 August 1989 59 Chisinau"
+  ]
+ },
+ {
+  "n": 10,
+  "label": "Hasdeu 98/1",
+  "q": [
+   "Strada Bogdan Petriceicu Hașdeu 98/1, Chișinău",
+   "Hașdeu 98/1, Chișinău",
+   "Strada Bogdan Petriceicu Hașdeu 98, Chișinău"
+  ]
+ }
 ]
