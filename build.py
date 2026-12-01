@@ -5,6 +5,8 @@ B=json.load(open("buildings.json"))
 out=[]
 for b in B:
     r=None
+    if b.get("fix"):
+        b["lat"],b["lon"]=b["fix"]; b["found"]="manual (Google Maps)"; out.append(b); continue
     for q in b["q"]:
         res=requests.get("https://nominatim.openstreetmap.org/search",params={"q":q,"format":"json","limit":1,"countrycodes":"md"},headers=UA,timeout=30).json()
         time.sleep(1.2)
