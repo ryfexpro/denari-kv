@@ -2,7 +2,7 @@ name: build-map
 on:
   push:
     branches: [maps]
-    paths: [build.py]
+    paths: [build.py, coords.json]
 permissions:
   contents: write
 jobs:
